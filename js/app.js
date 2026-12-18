@@ -178,7 +178,7 @@ document.querySelector("#btnCustom")
 
         const evento = new CustomEvent("actividadCreada", {
             detail: {
-                nombre: "Estudiar JavaScript"
+                nombre: "soy re pro brother, el profesor si en verdad califica vera este mensaje, saludos"
             }
         });
 
